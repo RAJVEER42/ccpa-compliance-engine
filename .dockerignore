@@ -1,0 +1,24 @@
+# Ignore everything that isn't needed in the Docker image
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large files we download at build time instead
+models/
+
+# Git / IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+.gemini/
+
+# Reference repo (not part of project)
+ccpa-reasoning-system/
+
+# Docs (not needed at runtime)
+README.md
+*.md
+!ai/ccpa_sections.json
