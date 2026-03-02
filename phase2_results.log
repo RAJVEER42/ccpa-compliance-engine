@@ -1,0 +1,36 @@
+=== RUN 1/3 ===
+Cold Start Time: 12s
+============================================================
+PHASE 2: FAILURE HANDLING & PERFORMANCE
+============================================================
+
+--- Measuring First Inference Latency ---
+First LLM inference took: 30.03s
+
+--- Failure Handing ---
+Testing: Empty prompt...
+  ❌ FAILED: status=500, data=timed out
+=== RUN 2/3 ===
+Cold Start Time: 11s
+============================================================
+PHASE 2: FAILURE HANDLING & PERFORMANCE
+============================================================
+
+--- Measuring First Inference Latency ---
+First LLM inference took: 30.02s
+
+--- Failure Handing ---
+Testing: Empty prompt...
+  ❌ FAILED: status=500, data=timed out
+=== RUN 3/3 ===
+Cold Start Time: 8s
+============================================================
+PHASE 2: FAILURE HANDLING & PERFORMANCE
+============================================================
+
+--- Measuring First Inference Latency ---
+First LLM inference took: 30.02s
+
+--- Failure Handing ---
+Testing: Empty prompt...
+  ❌ FAILED: status=500, data=timed out
